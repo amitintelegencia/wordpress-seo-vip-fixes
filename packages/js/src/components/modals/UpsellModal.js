@@ -57,16 +57,16 @@ export const UpsellModal = ( {
 		onClose={ onClose }
 		id={ id }
 	>
-		<Modal.Panel className="yst-max-w-[26.25rem] yst-p-0" hasCloseButton={ false }>
+		<Modal.Panel className="yst-max-w-md yst-p-0" hasCloseButton={ false }>
 			<Modal.Container>
-				<Modal.Container.Header className="yst-p-6 yst-border-b-slate-200 yst-border-b yst-flex yst-justify-start yst-gap-4 yst-items-center">
+				<Modal.Container.Header className="yst-p-6 yst-border-b-slate-200 yst-border-b yst-flex yst-justify-start yst-gap-3 yst-items-center">
 					{ isWooAd ? <ShoppingCartIcon className="yst-text-woo-light yst-w-6 yst-h-6 yst-scale-x-[-1]" />
 						: <YoastLogo className="yst-fill-primary-500 yst-w-5 yst-h-5" /> }
 					<Modal.Title
 						as="h3" className={
 							classNames(
 								isWooAd ? "yst-text-woo-light" : "yst-text-primary-500",
-								"yst-text-xl"
+								"yst-text-base yst-font-normal"
 							) }
 					>
 						{ modalTitle }
@@ -95,7 +95,7 @@ export const UpsellModal = ( {
 							<Button
 								as="a"
 								variant="upsell"
-								className="yst-my-2 yst-gap-1.5"
+								className="yst-my-2 yst-gap-1.5 yst-w-full"
 								href={ upsellLink }
 								target="_blank"
 								data-action="load-nfd-ctb"
@@ -109,7 +109,7 @@ export const UpsellModal = ( {
 								) }
 								<span className="yst-sr-only">{ __( "Opens in a new tab", "wordpress-seo" ) }</span>
 							</Button>
-							<div>{ note }</div>
+							<div className="yst-italic yst-text-slate-500 yst-mt-2">{ note }</div>
 						</div>
 					</div>
 				</Modal.Container.Content>
